@@ -1,5 +1,5 @@
 import { defineConfig } from 'vite'
 
 export default defineConfig({
-  base: '/Animal-Fruits-Catc/',
+  base: '/Animal-Fruits-Catch/',
 })
